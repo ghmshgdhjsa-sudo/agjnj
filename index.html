@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>骨折初步自检指南</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            padding: 40px;
+        }
+        h1 { color: #333; margin-bottom: 10px; text-align: center; }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+            color: #856404;
+        }
+        .section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        .section h2 { color: #667eea; font-size: 1.3em; margin-bottom: 15px; }
+        .checklist {
+            list-style: none;
+            padding-left: 0;
+        }
+        .checklist li {
+            padding: 10px 15px;
+            margin: 8px 0;
+            background: white;
+            border-radius: 6px;
+            border-left: 3px solid #28a745;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .checklist li:hover { transform: translateX(5px); box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .checklist li input[type="checkbox"] { margin-right: 10px; cursor: pointer; }
+        .checklist li.checked { background: #e8f5e9; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        table td, table th {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        table th { background: #667eea; color: white; }
+        table tr:hover { background: #f5f5f5; }
+        .emergency {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+            color: #721c24;
+            font-weight: bold;
+        }
+        .button-group {
+            text-align: center;
+            margin-top: 30px;
+        }
+        button {
+            padding: 12px 30px;
+            font-size: 1em;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 10px;
+            transition: all 0.3s;
+        }
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+        .btn-primary:hover { background: #5568d3; transform: translateY(-2px); }
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+        .btn-danger:hover { background: #c82333; }
+        .footer { text-align: center; margin-top: 30px; color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 骨折初步自检指南</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 20px;">此指南仅供参考，不能替代专业医疗诊断</p>
+
+        <div class="warning">
+            ⚠️ <strong>重要提示：</strong> 本指南仅用于初步判断，任何疑似骨折情况都应立即就医。在等待医疗救助期间，请保持患处固定和休息。
+        </div>
+
+        <div class="section">
+            <h2>🔍 骨折常见症状</h2>
+            <ul class="checklist" id="symptoms">
+                <li><input type="checkbox"> 受伤部位疼痛（特别是负重时加重）</li>
+                <li><input type="checkbox"> 肿胀和淤青（可能立即出现或几小时后）</li>
+                <li><input type="checkbox"> 活动受限或无法正常活动</li>
+                <li><input type="checkbox"> 变形或外观异常</li>
+                <li><input type="checkbox"> 骨擦音或异常弹响</li>
+                <li><input type="checkbox"> 麻木或刺痛感</li>
+                <li><input type="checkbox"> 皮肤苍白或循环不良</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🩹 常见骨折部位及表现</h2>
+            <table>
+                <tr>
+                    <th>骨折部位</th>
+                    <th>典型症状</th>
+                    <th>初步处理</th>
+                </tr>
+                <tr>
+                    <td><strong>手臂/手腕</strong></td>
+                    <td>肿胀、疼痛、无法握拳、变形</td>
+                    <td>用吊带固定，冰敷，不要移动</td>
+                </tr>
+                <tr>
+                    <td><strong>腿/脚踝</strong></td>
+                    <td>无法承重、肿胀、瘀伤、变形</td>
+                    <td>抬高患肢，冰敷，不要移动</td>
+                </tr>
+                <tr>
+                    <td><strong>肋骨</strong></td>
+                    <td>呼吸时疼痛加重、咳嗽疼痛</td>
+                    <td>浅呼吸，避免剧烈活动</td>
+                </tr>
+                <tr>
+                    <td><strong>脊椎</strong></td>
+                    <td>背部疼痛、麻木、下肢无力</td>
+                    <td>立即就医，避免移动</td>
+                </tr>
+                <tr>
+                    <td><strong>锁骨</strong></td>
+                    <td>肩膀疼痛、肩膀下垂、肿胀</td>
+                    <td>用吊带固定，冰敷</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>✅ RICE 急救步骤</h2>
+            <ol style="margin-left: 20px; line-height: 1.8;">
+                <li><strong>Rest（休息）：</strong>停止活动，让患肢休息</li>
+                <li><strong>Ice（冰敷）：</strong>用冰块或冷毛巾敷患处，每次15-20分钟，每天4-8次</li>
+                <li><strong>Compression（加压）：</strong>用弹性绷带轻轻包裹患处（不要过紧）</li>
+                <li><strong>Elevation（抬高）：</strong>将患肢抬高至心脏水平，有助于消肿</li>
+            </ol>
+        </div>
+
+        <div class="emergency">
+            🚨 <strong>立即就医情况：</strong><br>
+            • 严重疼痛或无法承受<br>
+            • 明显变形或扭曲<br>
+            • 皮肤破裂（开放性骨折）<br>
+            • 肢体苍白、冰冷或麻木<br>
+            • 脊椎、颈椎、肋骨受伤<br>
+            • 受伤后昏迷或意识不清<br>
+            • 受伤后呼吸困难
+        </div>
+
+        <div class="section">
+            <h2>📞 何时就医</h2>
+            <ul style="margin-left: 20px; line-height: 1.8;">
+                <li>任何疑似骨折都应在24小时内就医</li>
+                <li>严重症状应立即拨打120（急救电话）</li>
+                <li>X光是诊断骨折的标准方法</li>
+                <li>CT扫描可用于复杂骨折的评估</li>
+            </ul>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-danger" onclick="alert('请立即拨打120救护车！')">🚑 紧急救援 (120)</button>
+            <button class="btn-primary" onclick="printPage()">🖨️ 打印本页</button>
+            <button class="btn-primary" onclick="resetChecklist()">🔄 重置检查表</button>
+        </div>
+
+        <div class="footer">
+            <p>⚕️ 本文档仅供教育和参考之用，不能替代专业医疗建议。</p>
+            <p>如有任何症状，请立即咨询医疗专业人士。</p>
+            <p>更新时间：2026年4月</p>
+        </div>
+    </div>
+
+    <script>
+        const symptoms = document.querySelectorAll('#symptoms input[type="checkbox"]');
+        symptoms.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                this.parentElement.classList.toggle('checked');
+            });
+        });
+
+        function printPage() {
+            window.print();
+        }
+
+        function resetChecklist() {
+            symptoms.forEach(checkbox => {
+                checkbox.checked = false;
+                checkbox.parentElement.classList.remove('checked');
+            });
+            alert('检查表已重置');
+        }
+    </script>
+</body>
+</html>
